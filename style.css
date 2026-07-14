@@ -1,0 +1,551 @@
+/* =========================================
+   RESET & BASE STYLES
+========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #2b2d33;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #14213d;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 15px;
+  transition: all 0.25s ease;
+  border: 2px solid transparent;
+}
+
+.btn-primary {
+  background-color: #2a6ef0;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #1f57c4;
+}
+
+.btn-outline {
+  border-color: #2a6ef0;
+  color: #2a6ef0;
+  margin-left: 14px;
+}
+
+.btn-outline:hover {
+  background-color: #2a6ef0;
+  color: #ffffff;
+}
+
+.btn-small {
+  padding: 8px 18px;
+  font-size: 13px;
+  background-color: #2a6ef0;
+  color: #ffffff;
+}
+
+.btn-small:hover {
+  background-color: #1f57c4;
+}
+
+.btn-small-outline {
+  background-color: transparent;
+  border-color: #2a6ef0;
+  color: #2a6ef0;
+  margin-left: 10px;
+}
+
+.btn-small-outline:hover {
+  background-color: #2a6ef0;
+  color: #ffffff;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+
+.logo {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #14213d;
+}
+
+.logo span {
+  color: #2a6ef0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  font-weight: 500;
+  font-size: 15px;
+  color: #2b2d33;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.nav-links a:hover {
+  color: #2a6ef0;
+}
+
+/* Hide the checkbox input used for the mobile menu toggle */
+.menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 200;
+}
+
+.hamburger span {
+  width: 26px;
+  height: 3px;
+  background-color: #14213d;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+.hero {
+  padding: 90px 0 70px;
+  background: linear-gradient(180deg, #f4f7fc 0%, #ffffff 100%);
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-greeting {
+  color: #2a6ef0;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.hero-text h1 {
+  font-size: 46px;
+  margin-bottom: 8px;
+}
+
+.hero-role {
+  font-size: 22px;
+  color: #2a6ef0;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.hero-desc {
+  max-width: 480px;
+  color: #555b66;
+  margin-bottom: 28px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+}
+
+.hero-image {
+  flex: 0 0 auto;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid #ffffff;
+  box-shadow: 0 12px 30px rgba(20, 33, 61, 0.15);
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================================
+   SECTION COMMON STYLES
+========================================= */
+.section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #7a8091;
+  margin-bottom: 45px;
+  font-size: 15px;
+}
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+.about {
+  background-color: #f9fafc;
+}
+
+.about-content {
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-content p {
+  color: #555b66;
+  margin-bottom: 16px;
+}
+
+.about-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px 40px;
+  margin-top: 30px;
+  text-align: left;
+}
+
+.info-item {
+  font-size: 15px;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #14213d;
+  margin-right: 6px;
+}
+
+/* =========================================
+   SKILLS SECTION
+========================================= */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.skill-card {
+  background-color: #ffffff;
+  border: 1px solid #eaecf1;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.skill-card h4 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #eaecf1;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-bar span {
+  display: block;
+  height: 100%;
+  background-color: #2a6ef0;
+  border-radius: 6px;
+}
+
+/* =========================================
+   PROJECTS SECTION
+========================================= */
+.projects {
+  background-color: #f9fafc;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.project-card {
+  background-color: #ffffff;
+  border: 1px solid #eaecf1;
+  border-radius: 10px;
+  padding: 26px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(20, 33, 61, 0.1);
+}
+
+.project-info h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.project-info p {
+  font-size: 14px;
+  color: #666c78;
+  margin-bottom: 16px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tags span {
+  background-color: #eef3fe;
+  color: #2a6ef0;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.project-links {
+  display: flex;
+}
+
+/* =========================================
+   CONTACT SECTION
+========================================= */
+.contact-content {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-content p {
+  color: #555b66;
+  margin-bottom: 30px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+}
+
+.social-icon {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #eef3fe;
+  color: #2a6ef0;
+  transition: all 0.25s ease;
+}
+
+.social-icon:hover {
+  background-color: #2a6ef0;
+  color: #ffffff;
+  transform: translateY(-4px);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+.footer {
+  background-color: #14213d;
+  color: #c8ccd6;
+  text-align: center;
+  padding: 22px 0;
+  font-size: 14px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN (NO JAVASCRIPT)
+========================================= */
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-text h1 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background-color: #ffffff;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05);
+  }
+
+  .nav-links a {
+    width: 100%;
+    text-align: center;
+    padding: 16px 0;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  /* Checkbox hack: show menu when checkbox is checked, pure CSS */
+  .menu-toggle:checked ~ .navbar .nav-links {
+    max-height: 300px;
+  }
+
+  .menu-toggle:checked ~ .navbar .hamburger span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .menu-toggle:checked ~ .navbar .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle:checked ~ .navbar .hamburger span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  .hero-inner {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 220px;
+    height: 220px;
+  }
+
+  .about-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .hero-role {
+    font-size: 18px;
+  }
+
+  .btn-outline {
+    margin-left: 0;
+    margin-top: 12px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+}
